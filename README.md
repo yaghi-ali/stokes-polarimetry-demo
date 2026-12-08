@@ -1,4 +1,4 @@
-# Stokes polarimetry — OptiIA Consulting
+# Stokes polarimetry
 
 Reconstruct polarization from six ideal analyzer measurements.
 
@@ -35,4 +35,4 @@ Four tests exercise exact reference cases, independent data or noise realization
 
 Scientific computing, instrumentation data analysis, image processing and Python automation.
 
-[More project examples](https://github.com/yaghi-ali) · [OptiIA Consulting](https://www.optiia-consulting.fr) · contact@optiia-consulting.fr
+[More project examples](https://github.com/yaghi-ali)
